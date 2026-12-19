@@ -1,26 +1,33 @@
 # Sebastian Guo
 
-**Strategy & Operations · Product Operations · Business Analytics**
+**Strategy & Operations · Product Operations · Business Analytics**  
+Barcelona, Spain · MSc in Management, Business Analytics · UPF Barcelona School of Management
 
-Barcelona, Spain &nbsp; / &nbsp; MSc in Management, Business Analytics · UPF Barcelona School of Management
+I turn customer access problems into product launches and use SQL and Python to decide where to spend, which campaigns to scale and how to allocate staff. At MEXC, I secured approval for a UK app download page, led delivery with IT and helped regional teams roll it out globally. I also coordinated a mobile web option for customers who wanted to use the service without installing the app.
 
-At MEXC, I identified a UK app download problem, secured support from headquarters and led the first release with IT in **25 days**. I then helped regional teams adapt it for global rollout. I also coordinated work across departments on a **mobile web** option so customers could use the service without downloading the app.
+## Professional Projects — MEXC Global
 
-I use SQL and Python to evaluate growth, customer feedback and delivery decisions. For a project management example, explore the campaign calendar. For experiment design, compare the reactivation offers.
+| ID | Code and methods | Business question or finding | Dashboard |
+|---|---|---|---|
+| **M01** | [App Distribution & Mobile Web Access](https://github.com/SebGuo/global-app-distribution-operations) | I led the UK download page launch in 25 days. The case follows app and mobile web users through to their first paid trade. | [Activation funnel ↗](https://sebguo.github.io/global-app-distribution-operations/) |
+| **M02** | [Growth Strategy & Unit Economics](https://github.com/SebGuo/exchange-growth-analytics) | Which of seven channels merits more spend after account screening and partner payouts? | [Channel economics ↗](https://sebguo.github.io/exchange-growth-analytics/results/) |
+| **M03** | [Commercial Strategy & Investment](https://github.com/SebGuo/event-commercial-analytics) | Which events cover delivery and travel costs after accounting for existing trading activity? | [Event returns ↗](https://sebguo.github.io/event-commercial-analytics/) |
+| **M04** | [Customer Lifecycle & Reactivation](https://github.com/SebGuo/customer-reactivation-analytics) | Would customers return without a reward? Compare email, in-app messaging and a paid offer against a holdout. | [Reactivation test ↗](https://sebguo.github.io/customer-reactivation-analytics/) |
+| **M05** | [Campaign Portfolio Operations](https://github.com/SebGuo/campaign-portfolio-operations) | Reschedule ten launches across three teams. Moving three dates clears 12 hours of excess demand in the simulation. | [Capacity planner ↗](https://sebguo.github.io/campaign-portfolio-operations/) |
 
-## Selected work
+M01 and M02 share one UK cohort of **12,023 registrations and 4,211 first traders** before screening. The public analysis uses synthetic records at that scale and counts fee-paying trades for activation. M03 reconstructs event economics. M04 and M05 are independent simulations of reactivation and scheduling decisions.
 
-| Case study | Decision | Interactive view |
-|---|---|---|
-| 01 · [Product operations](https://github.com/SebGuo/global-app-distribution-operations) | How can customers access the product through an app or mobile web, and which registrations belong to the download page? | [Activation funnel ↗](https://sebguo.github.io/global-app-distribution-operations/) |
-| 02 · [Growth strategy](https://github.com/SebGuo/exchange-growth-analytics) | Which of seven acquisition channels merits more spend after partner payouts and account review? | [Channel economics ↗](https://sebguo.github.io/exchange-growth-analytics/results/) |
-| 03 · [Commercial strategy](https://github.com/SebGuo/event-commercial-analytics) | Which events should we fund again after accounting for existing customer activity and full delivery costs? | [Event returns ↗](https://sebguo.github.io/event-commercial-analytics/) |
-| 04 · [Applied AI](https://github.com/SebGuo/ai-financial-sentiment-analytics) | Which complaints need investigation? How should we compare sentiment models for financial news? | [Feedback & models ↗](https://sebguo.github.io/ai-financial-sentiment-analytics/) |
-| 05 · [Customer lifecycle](https://github.com/SebGuo/customer-reactivation-analytics) | How many customers would return anyway, and do extra fees cover rewards? | [Reactivation test ↗](https://sebguo.github.io/customer-reactivation-analytics/) |
-| 06 · [Project delivery](https://github.com/SebGuo/campaign-portfolio-operations) | Which launches can move when ten campaigns compete for design, QA and operations time? | [Capacity planner ↗](https://sebguo.github.io/campaign-portfolio-operations/) |
+## Academic Projects — UPF Barcelona School of Management
 
-### How to read the figures
+[Explore all six interactive cases ↗](https://sebguo.github.io/upf-business-analytics/) · [Portfolio source and offline editions](https://github.com/SebGuo/upf-business-analytics)
 
-The first two studies share one UK cohort. **12,023 registrations and 4,211 first traders** are reported totals before screening. The public model uses synthetic records at that scale and requires a fee-paying trade for activation. Count the cohort once across both projects.
+| ID | Code and methods | Business question or finding | Dashboard |
+|---|---|---|---|
+| **A01** | [Financial Sentiment & Customer Intelligence](https://github.com/SebGuo/ai-financial-sentiment-analytics) | Compare five models from a UPF team study of financial news. A separate simulation flags complaints in 480 posts. | [Feedback & models ↗](https://sebguo.github.io/ai-financial-sentiment-analytics/) |
+| **A02** | [Operations Strategy & Resource Optimisation](https://github.com/SebGuo/operations-resource-optimisation) | Test 19 network scenarios. A 10% capacity reserve adds 0.84% to modelled cost. | [Site planning ↗](https://sebguo.github.io/operations-resource-optimisation/) |
+| **A03** | [Business Strategy & Financial Planning / BlockBuddy](https://github.com/SebGuo/business-strategy-financial-planning) | Stress-test a five-year business plan informed by 120 survey responses. Would year four break even without advertising? | [Financial model ↗](https://sebguo.github.io/business-strategy-financial-planning/) |
+| **A04** | [Pricing Strategy & Predictive Analytics](https://github.com/SebGuo/rental-pricing-analytics) | Prioritise Barcelona rental price reviews. Raising the price-gap threshold from 30% to 50% narrows the queue from 1,372 to 572 listings. | [Price review ↗](https://sebguo.github.io/rental-pricing-analytics/) |
+| **A05** | [Size Assortment & Inventory Planning](https://github.com/SebGuo/size-assortment-inventory-planning) | Compare three to seven sizes and allocate a 2,000-unit order across 360 cost scenarios. | [Purchase plan ↗](https://sebguo.github.io/size-assortment-inventory-planning/) |
+| **A06** | [Customer Retention & Churn Analytics](https://github.com/SebGuo/customer-retention-analytics) | The highest-risk fifth accounts for 49.7% of churn in the test set. Design a pilot to measure the effect of outreach. | [Churn pilot ↗](https://sebguo.github.io/customer-retention-analytics/) |
 
-The rollout account describes my work. The lifecycle experiment uses an independent synthetic population. The campaign calendar illustrates scheduling decisions with fictional briefs and capacity limits. The public analyses use simulated data, and the historical model scores come from a university group project.
+A01 combines a team benchmark with an independent customer feedback simulation in one case. A03 is my master’s thesis business plan. Its financial figures are projections. The individual repositories document group contributions, independent extensions and data limitations.
