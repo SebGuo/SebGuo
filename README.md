@@ -16,6 +16,8 @@ I lead product launches, allocate acquisition budgets and negotiate with supplie
 
 Select a project ID for the case study, a title for the source code or a dashboard to explore the analysis.
 
+**[Fintech Agent Skills](https://github.com/SebGuo/fintech-agent-skills)** · 16 reusable skills for checking growth metrics, reviewing CVs and testing agent workflows. [Examples](https://github.com/SebGuo/fintech-agent-skills/blob/main/EXAMPLES.md) · [中文指南](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.zh-CN.md)
+
 ## Professional Projects — MEXC Global
 
 **Marketing & Strategy Manager · UK** (Jul 2025 – Dec 2025) &nbsp; / &nbsp; **Event Manager** (Jan 2025 – Jun 2025)
