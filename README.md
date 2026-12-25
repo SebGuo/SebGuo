@@ -3,32 +3,32 @@
 **Strategy & Operations · Product Operations · Business Analytics**  
 Barcelona, Spain · MSc in Management, Business Analytics · UPF Barcelona School of Management
 
-Launching digital products, allocating growth budgets and measuring commercial returns across international markets.
+I lead product launches, allocate acquisition budgets and negotiate with suppliers. These cases show how I use SQL and Python to make operating decisions.
 
-**[Explore the portfolio ↗](https://sebguo.github.io/)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sebastian-guo/) &nbsp; · &nbsp; [sebastianguoxy@gmail.com](mailto:sebastianguoxy@gmail.com) &nbsp; · &nbsp; UPF alumni [xinyuan.guo@alum.upf.edu](mailto:xinyuan.guo@alum.upf.edu)
+**[Explore the portfolio ↗](https://sebguo.github.io/)** · [CV](https://sebguo.github.io/cv/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sebastian-guo/) &nbsp; · &nbsp; [sebastianguoxy@gmail.com](mailto:sebastianguoxy@gmail.com) &nbsp; · &nbsp; UPF alumni [xinyuan.guo@alum.upf.edu](mailto:xinyuan.guo@alum.upf.edu)
 
 ### Selected work
 
-| Product delivery | Growth strategy | Investment decisions |
+| Product leadership & global rollout | Acquisition budget management | Commercial negotiation & cost control |
 |---|---|---|
 | **[M01 · Mobile access](https://sebguo.github.io/cases/m01/)** | **[M02 · Channel economics](https://sebguo.github.io/cases/m02/)** | **[M03 · Event investment](https://sebguo.github.io/cases/m03/)** |
-| Secured approval and led a UK download page launch in **25 days**. Coordinated mobile web access and supported global rollout. | Managed **$300,000+** across 30+ UK campaigns. Rebuilt a seven-channel comparison using synthetic data. | Delivered **eight events** across three countries and introduced a playbook across five. Modelled returns after travel and delivery costs. |
+| Identified a UK app access barrier, secured approval and **led delivery with IT**. Supported the global rollout. | Managed **$300K+** across 30+ UK campaigns. In Q4 2025, CAC fell **25%** and marketing ROI rose **35%** versus Q3. | Managed **€160K** across eight events, excluding staff travel. Negotiated **15% savings** with 15 suppliers. |
 
 Select a project ID for the case study, a title for the source code or a dashboard to explore the analysis.
 
 ## Professional Projects — MEXC Global
 
-**Marketing & Strategy Manager · UK** (Jul–Dec 2025) &nbsp; / &nbsp; **Event Manager** (Jan–Jun 2025)
+**Marketing & Strategy Manager · UK** (Jul 2025 – Dec 2025) &nbsp; / &nbsp; **Event Manager** (Jan 2025 – Jun 2025)
 
 | ID | Code and methods | Business question or finding | Dashboard |
 |---|---|---|---|
-| **[M01](https://sebguo.github.io/cases/m01/)** | [App Distribution & Mobile Web Access](https://github.com/SebGuo/global-app-distribution-operations) | Led a UK download page launch in 25 days and supported its global rollout. The dashboard tracks app and web registrations through paid activation. | [Activation funnel ↗](https://sebguo.github.io/global-app-distribution-operations/) |
+| **[M01](https://sebguo.github.io/cases/m01/)** | [App Distribution & Mobile Web Access](https://github.com/SebGuo/global-app-distribution-operations) | How do app and mobile web sign-ups compare on first fee-paying trades? | [Activation funnel ↗](https://sebguo.github.io/global-app-distribution-operations/) |
 | **[M02](https://sebguo.github.io/cases/m02/)** | [Growth Strategy & Unit Economics](https://github.com/SebGuo/exchange-growth-analytics) | Which of seven channels merits more spend after account screening and partner payouts? | [Channel economics ↗](https://sebguo.github.io/exchange-growth-analytics/results/) |
-| **[M03](https://sebguo.github.io/cases/m03/)** | [Commercial Strategy & Investment](https://github.com/SebGuo/event-commercial-analytics) | Which events cover delivery and travel costs after accounting for existing trading activity? | [Event returns ↗](https://sebguo.github.io/event-commercial-analytics/) |
+| **[M03](https://sebguo.github.io/cases/m03/)** | [Commercial Strategy & Investment](https://github.com/SebGuo/event-commercial-analytics) | Which events merit renewal after travel costs? Which supplier invoices need review? | [Event returns ↗](https://sebguo.github.io/event-commercial-analytics/) |
 | **[M04](https://sebguo.github.io/cases/m04/)** | [Customer Lifecycle & Reactivation](https://github.com/SebGuo/customer-reactivation-analytics) | Would customers return without a reward? Compare email, in-app messaging and a paid offer against a holdout. | [Reactivation test ↗](https://sebguo.github.io/customer-reactivation-analytics/) |
-| **[M05](https://sebguo.github.io/cases/m05/)** | [Campaign Portfolio Operations](https://github.com/SebGuo/campaign-portfolio-operations) | Reschedule ten launches across three teams. Moving three dates clears 12 hours of excess demand in the simulation. | [Capacity planner ↗](https://sebguo.github.io/campaign-portfolio-operations/) |
+| **[M05](https://sebguo.github.io/cases/m05/)** | [Campaign Portfolio Operations](https://github.com/SebGuo/campaign-portfolio-operations) | When three teams cannot deliver all ten campaigns, which launch should move to the next cycle? | [Capacity planner ↗](https://sebguo.github.io/campaign-portfolio-operations/) |
 
-M01 and M02 share one UK cohort of **12,023 registrations and 4,211 first traders** before screening. The public analysis uses synthetic records at that scale and counts fee-paying trades for activation. M03 reconstructs event economics. M04 and M05 are independent simulations of reactivation and scheduling decisions.
+M01 and M02 share one UK cohort of **12,023 registrations and 4,211 first traders** before screening. The public analysis uses synthetic records at that scale and counts fee-paying trades for activation. M03 covers event delivery, M04 customer reactivation and M05 launch planning at MEXC. The public models use example expenses, customer records and schedules to protect confidential information. Model outputs are illustrative.
 
 ## Academic Projects — UPF Barcelona School of Management
 
