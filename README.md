@@ -20,6 +20,8 @@ Select a project ID for the case study, a title for the source code or a dashboa
 
 **[Fintech Agent Skills](https://github.com/SebGuo/fintech-agent-skills)** · 34 skills across [eight collections](https://sebguo.github.io/agent-skills/) for growth analysis, career materials, search visibility and agent testing. [Examples](https://github.com/SebGuo/fintech-agent-skills/blob/main/EXAMPLES.md) · [中文指南](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.zh-CN.md)
 
+[Check resume percentages for free](https://sebguo.github.io/agent-skills/resume-metrics/?src=profile) · Compare percentages and percentage points before an interview.
+
 [Try the conversion calculator](https://sebguo.github.io/agent-skills/#conversion-drop) · See how a shift in audience can cut conversion from 17% to 8% without any segment performing worse.
 
 ## Professional Projects — MEXC Global
