@@ -20,6 +20,8 @@ Select a project ID for the case study, a title for the source code or a dashboa
 
 **[Fintech Agent Skills](https://github.com/SebGuo/fintech-agent-skills)** · 34 skills across [eight collections](https://sebguo.github.io/agent-skills/) for growth analysis, career materials, search visibility and agent testing. [Examples](https://github.com/SebGuo/fintech-agent-skills/blob/main/EXAMPLES.md) · [中文指南](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.zh-CN.md)
 
+[Try the conversion calculator](https://sebguo.github.io/agent-skills/#conversion-drop) · See how a shift in audience can cut conversion from 17% to 8% without any segment performing worse.
+
 ## Professional Projects — MEXC Global
 
 **Marketing & Strategy Manager · UK** (Jul 2025 – Dec 2025) &nbsp; / &nbsp; **Event Manager** (Jan 2025 – Jun 2025)
