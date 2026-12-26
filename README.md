@@ -7,6 +7,8 @@ I lead product launches, allocate acquisition budgets and negotiate with supplie
 
 **[Explore the portfolio ↗](https://sebguo.github.io/)** · [CV](https://sebguo.github.io/cv/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sebastian-guo/) &nbsp; · &nbsp; [sebastianguoxy@gmail.com](mailto:sebastianguoxy@gmail.com) &nbsp; · &nbsp; UPF alumni [xinyuan.guo@alum.upf.edu](mailto:xinyuan.guo@alum.upf.edu)
 
+[Recruiter profile](https://sebguo.github.io/profile/) · [Español](https://sebguo.github.io/es/) · [中文简介](https://sebguo.github.io/zh/) · [AI agent skills](https://sebguo.github.io/agent-skills/)
+
 ### Selected work
 
 | Product leadership & global rollout | Acquisition budget management | Commercial negotiation & cost control |
